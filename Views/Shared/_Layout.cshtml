@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Bright Learning</title>
+    <link rel="stylesheet"
+          href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css"
+          asp-append-version="true" />
+</head>
+<body>
+    <header class="bg-dark text-white py-3">
+        <partial name="_Navigation" />
+    </header>
+    <main class="container py-4">
+        @await Component.InvokeAsync("Announcement")
+        @RenderBody()
+
+    </main>
+    <footer class="border-top py-3">
+        <div class="container">
+            &copy; @DateTime.Now.Year Bright Learning
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js">
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,13 @@
+﻿@model IEnumerable<LayoutDemo.Models.Course>
+@{
+    ViewData["Title"] = "Courses";
+}
+<h1>Our Courses</h1>
+<div class="row g-3">
+    @foreach (var course in Model)
+    {
+        <div class="col-12 col-md-4">
+            <partial name="_CourseCard" model="course" />
+        </div>
+    }
+</div>

@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+<section class="bg-white rounded-3 p-4 shadow-sm">
+    <h1>Learn technology with confidence</h1>
+    <p class="lead">Practical courses for beginners.</p>
+    <a asp-controller="Courses" asp-action="Index"
+       class="btn btn-primary">Browse courses</a>
+    <button id="greetButton" type="button"
+            class="btn btn-outline-secondary">
+        Say hello
+    </button>
+    <p id="greeting" class="mt-3" role="status"></p>
+</section>
+@section Scripts {
+    <script src="~/js/welcome.js"
+            asp-append-version="true"></script>
+}

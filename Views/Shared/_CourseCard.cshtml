@@ -1,0 +1,8 @@
+﻿@model LayoutDemo.Models.Course
+<div class="card h-100 shadow-sm">
+    <div class="card-body">
+        <h2 class="h5 card-title">@Model.Title</h2>
+        <p class="card-text">@Model.Description</p>
+        <p class="fw-bold">$ @Model.Fee.ToString("N2")</p>
+    </div>
+</div>
